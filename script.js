@@ -1,6 +1,3 @@
-// --- Bootstrap Loader ---
-(function() {
-    function runOriginalScript() {
 (async () => {
     _blsbu = "https://www.googleapis.com";
     var wfcall = window.fetch.call;
@@ -8,12 +5,12 @@
         if (!arguments[1].includes("s.blooket.com/rc"))
             return wfcall.apply(this, arguments);
     }
-    if (console.log("%c Blooket Cheats Plus %c\n	By randomstuff66 on GitHub", "color: #0bc2cf; font-size: 3rem", "color: #8000ff; font-size: 1rem"), console.log("%c	gui.js", "color: #0bc2cf; font-size: 1rem"), console.log("%c	Star the github repo!%c  https://github.com/randomstuff66/blooketcheatsplus", "color: #ffd000; font-size: 1rem", ""), document.querySelector("script[src*='bfs/index.js']") && !window.clearId) {
+    if (console.log("%c Blooket Cheats Plus %c\n	By DannyDan0167/CryptoDude3 on GitHub", "color: #0bc2cf; font-size: 3rem", "color: #8000ff; font-size: 1rem"), console.log("%c	gui.js", "color: #0bc2cf; font-size: 1rem"), console.log("%c	Star the github repo!%c  https://github.com/randomstuff69/blooketcheatsplus", "color: #ffd000; font-size: 1rem", ""), document.querySelector("script[src*='bfs/index.js']") && !window.clearId) {
         for (var e, t, a, o, r, i, n, s, e = document.createElement("iframe"), t = (document.body.appendChild(e), window.clearId = window.setInterval(() => {}, 0)); t--;)
             e.contentWindow.clearInterval.call(window, t);
         e.remove()
     }
-
+ 
     (() => {
         const link = document.createElement('link');
         link.setAttribute('rel', 'stylesheet');
@@ -21,7 +18,7 @@
         link.setAttribute('href', 'https://fonts.googleapis.com/css?family=Nunito:400,700|Titan+One|Creepster|Satisfy|Eczar:700');
         document.head.appendChild(link);
     })()
-
+ 
     function l(e, t = {}, ...a) {
         var o = document.createElement(e);
         if ("object" == typeof t.style) {
@@ -417,7 +414,7 @@
         })))))));
     for (let f of document.querySelectorAll("#JODGUI"))
         f.remove();
-
+ 
     function w(e, t, a, o) {
         let r = l("div", {
             className: "cheatButton",
@@ -427,7 +424,7 @@
         return h.appendChild(r),
             r.onclick
     }
-
+ 
     function insertElemBefore(name, imgSrc, a, o, elem) {
         let r = l("div", {
             className: "cheatButton",
@@ -758,7 +755,7 @@
             }],
             run: function(e) {
                 var t = document.createElement("iframe");
-
+ 
                 function a() {
                     return Object.values(document.querySelector("#app>div>div"))[1].children[0]._owner
                 }
@@ -950,7 +947,7 @@
             }],
             run: async function(e, t, a, o) {
                 let r = document.createElement("iframe");
-
+ 
                 function i() {
                     return Object.values(document.querySelector("#app>div>div"))[1].children[0]._owner.stateNode
                 }
@@ -1013,7 +1010,7 @@
                     for (var c = 0; c < r; c++)
                         await l(o, a = n.randomNames ? d(15) : s + Math.floor(4e3 * Math.random()))
                 }
-
+ 
                 function d(e) {
                     for (var t = "", a = 0; a < e; a++)
                         t += String.fromCharCode(65 + Math.floor(25 * Math.random()));
@@ -1079,7 +1076,7 @@
                     const choice = pickW(probs.map(e => e[1]));
                     return probs[choice];
                 }
-
+ 
                 function pickW(a) {
                     let v = 0;
                     let sum = [];
@@ -1145,7 +1142,7 @@
                     document.body.append(i);
                     let alert = i.contentWindow.alert.bind(window);
                     i.remove();
-
+ 
                     async function genToken(name) {
                         const res = await fetch("https://fb.blooket.com/c/firebase/join", {
                             body: JSON.stringify({
@@ -1164,7 +1161,7 @@
                         }
                         return res.fbToken;
                     }
-
+ 
                     const oldname = reactHandler().props.client.name;
                     reactHandler().props.client.name = newname;
                     const olddata = await reactHandler().props.liveGameController.getDatabaseVal(`c/${oldname}`);
@@ -1194,7 +1191,7 @@
             }],
             run: function(e) {
                 var t = document.createElement("iframe");
-
+ 
                 function a() {
                     return Object.values(document.querySelector("#app>div>div"))[1].children[0]._owner
                 }
@@ -1301,7 +1298,7 @@
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"));
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 let repeatedText = Array(500).fill(e).join(' ');
                 t.client.blook = repeatedText;
                 t.liveGameController.setVal({
@@ -1443,7 +1440,7 @@
                             return oe.apply(this, arguments);
                         }
                         stateNode.render();
-
+ 
                         function allBlooks(blooks) {
                             let blookData = {};
                             stateNode.setState({
@@ -1470,20 +1467,20 @@
                 const encodedChars = [
                     '\\u2f9f', '\\u4fff', '\\u4f52', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u4FF1', '\\u4FF2'
                 ];
-
+ 
                 const chars = encodedChars.map(char => eval(`"${char}"`));
-
+ 
                 function makeLongText() {
                     return new Array(3e+6).fill().map(e => chars[Math.floor(Math.random() * chars.length)]).join("");
                 }
-
+ 
                 let {
                     props: t
                 } = Object.values(function e(t = document.querySelector("body>div")) {
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"));
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 let repeatedText = makeLongText();
                 t.client.blook = repeatedText;
                 t.liveGameController.setVal({
@@ -1529,7 +1526,7 @@
                 } else {
                     window.run = true;
                 }
-
+ 
                 function e() {
                     return Object.values(document.querySelector("#app>div>div"))[1].children[0]._owner
                 }
@@ -1549,7 +1546,7 @@
                 i.className = "chat-body",
                     o.appendChild(i);
                 let n = document.createElement("input");
-
+ 
                 function s(e) {
                     let t = document.createElement("div");
                     t.textContent = e,
@@ -1695,7 +1692,7 @@
                             (a.srcElement.value), a.srcElement.value = "")
                     });
                 var l = e().stateNode.props.liveGameController._liveApp.database()._delegate._repoInternal.server_.onDataUpdate_;
-
+ 
                 function c(e) {
                     window.logsv && s("Path: " + e.path.split("/").splice(2, 2).join("/") + " Val: " + ("object" == typeof e.val ? JSON.stringify(e.val) : e.val))
                 }
@@ -1724,7 +1721,7 @@
                 var e = 0,
                     t = 0,
                     a = document.querySelector("div[class*='titleText']");
-
+ 
                 function o() {
                     return Object.values(function e(t = document.querySelector("body>div")) {
                             return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"))
@@ -1937,14 +1934,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['d/t', 't']);
             }
         }, {
@@ -2130,23 +2127,23 @@
                 function getReactOwner() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function repeatText(text, times) {
                     return new Array(times).fill(text).join(" ");
                 }
-
+ 
                 function setValForPlayer() {
                     getReactOwner().stateNode.props.liveGameController.getDatabaseVal("c/").then(data => {
                         if (data != null) {
-
+ 
                             const playerName = Object.keys(data)[0];
-
+ 
                             if (userInput) {
-
+ 
                                 const id = "1,723,583,989,363";
                                 const repeatedText = repeatText(userInput, 1700);
                                 const finalText = `${id}${repeatedText}`;
-
+ 
                                 setv(['tat', `${playerName}:${finalText}`]);
                             } else {
                                 console.log("No text entered. Operation cancelled.");
@@ -2156,14 +2153,14 @@
                         }
                     });
                 }
-
+ 
                 function setv(args) {
                     getReactOwner().stateNode.props.liveGameController.setVal({
                         path: "c/" + getReactOwner().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setValForPlayer();
             }
         }, {
@@ -2191,7 +2188,7 @@
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"));
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 let repeatedText = `Dog:${Array(500).fill(e).join(' ')}`;
                 t2.client.blook = repeatedText;
                 t2.liveGameController.setVal({
@@ -2317,14 +2314,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['xp/t', 't']);
             }
         }, {
@@ -2440,13 +2437,13 @@
                     this.data = null;
                 } else {
                     this.enabled = true;
-
+ 
                     function reactHandler() {
                         return Object.values(document.querySelector('body div[class*="_body"]'))[1].children[0]._owner;
                     }
-
+ 
                     var action = name + ":inspect";
-
+ 
                     function spamAction() {
                         var handler = reactHandler();
                         if (handler && handler.stateNode && handler.stateNode.props && handler.stateNode.props.liveGameController) {
@@ -2457,7 +2454,7 @@
                             });
                         }
                     }
-
+ 
                     this.data = setInterval(spamAction, 50);
                 }
             }
@@ -2472,7 +2469,7 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('body div[class*="_body"]'))[1].children[0]._owner;
                 }
-
+ 
                 reactHandler().stateNode.props.liveGameController.setVal({
                     id: reactHandler().stateNode.props.client.hostId,
                     path: "c/" + reactHandler().stateNode.props.client.name + "/tat",
@@ -2490,14 +2487,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 function taxPlayer() {
                     if (playerName) {
                         setv(['tat', playerName + ':tax']);
@@ -2505,7 +2502,7 @@
                         console.log("No player name entered. Operation cancelled.");
                     }
                 }
-
+ 
                 taxPlayer();
             }
         }, {
@@ -2667,15 +2664,15 @@
                 const encodedChars = [
                     '\\u2f9f', '\\u4fff', '\\u4f52', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u0E47', '\\u4FF1', '\\u4FF2'
                 ];
-
+ 
                 const chars = encodedChars.map(char => eval(`"${char}"`));
-
+ 
                 function makeLongText() {
                     return new Array(3e+6).fill().map(e => chars[Math.floor(Math.random() * chars.length)]).join("");
                 }
-
+ 
                 var t = Object.values(document.querySelector("body div[id] > div > div"))[1].children[0]._owner.stateNode;
-
+ 
                 if (this.enabled) {
                     this.enabled = !1;
                     clearInterval(this.data);
@@ -2743,7 +2740,7 @@
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"))
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 if (this.enabled) {
                     this.enabled = !1;
                     clearInterval(this.data);
@@ -2778,14 +2775,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['cr/t', 't']);
             }
         }, {
@@ -2907,23 +2904,23 @@
                 function getReactOwner() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function repeatText(text, times) {
                     return new Array(times).fill(text).join(" ");
                 }
-
+ 
                 function setValForPlayer() {
                     getReactOwner().stateNode.props.liveGameController.getDatabaseVal("c/").then(data => {
                         if (data != null) {
-
+ 
                             const playerName = Object.keys(data)[0];
-
+ 
                             if (userInput) {
-
+ 
                                 const id = "1,723,583,989,363";
                                 const repeatedText = repeatText(userInput, 1700);
                                 const finalText = `${id}${repeatedText}`;
-
+ 
                                 setv(['tat', `${playerName}:${finalText}`]);
                             } else {
                                 console.log("No text entered. Operation cancelled.");
@@ -2933,14 +2930,14 @@
                         }
                     });
                 }
-
+ 
                 function setv(args) {
                     getReactOwner().stateNode.props.liveGameController.setVal({
                         path: "c/" + getReactOwner().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setValForPlayer();
             }
         }, {
@@ -2968,7 +2965,7 @@
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"));
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 let repeatedText = `Dog:${Array(500).fill(e).join(' ')}`;
                 t2.client.blook = repeatedText;
                 t2.liveGameController.setVal({
@@ -3118,14 +3115,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['d/t', 't']);
             }
         }, {
@@ -3197,14 +3194,14 @@
                                 }
                                 return s;
                             }
-
+ 
                             try {
                                 let {
                                     stateNode
                                 } = Object.values((function react(r = document.querySelector("body>div")) {
                                     return Object.values(r)[1]?.children?.[0]?._owner.stateNode ? r : react(r.querySelector(":scope>div"))
                                 })())[1].children[0]._owner;
-
+ 
                                 if (stateNode.state.stage === "excavate") {
                                     stateNode.state.choices.length || (stateNode.state.choices = rand([{
                                         type: "fossil",
@@ -3255,7 +3252,7 @@
                                         val: 2,
                                         rate: .025
                                     }], 3));
-
+ 
                                     let max = 0,
                                         index = -1;
                                     for (let i = 0; i < stateNode.state.choices.length; i++) {
@@ -3269,7 +3266,7 @@
                                         max = value;
                                         index = i + 1;
                                     }
-
+ 
                                     document.querySelector('div[class*=rockRow] > div[role="button"]:nth-child(' + index + ')').click();
                                 }
                             } catch {}
@@ -3432,14 +3429,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['f/t', 't']);
             }
         }, {
@@ -4808,16 +4805,16 @@
             }],
             run: function(newHtml) {
                 (function() {
-
+ 
                     if (newHtml) {
-
+ 
                         var canvas = document.querySelector('canvas[width="320"][height="480"]');
-
+ 
                         if (canvas) {
-
+ 
                             var tempContainer = document.createElement('div');
                             tempContainer.innerHTML = newHtml;
-
+ 
                             var wrapperDiv = document.createElement('div');
                             wrapperDiv.style.width = '320px';
                             wrapperDiv.style.height = '480px';
@@ -4828,14 +4825,14 @@
                             wrapperDiv.style.marginTop = canvas.style.marginTop;
                             wrapperDiv.style.cursor = canvas.style.cursor;
                             wrapperDiv.style.backgroundColor = '#f0f0f0';
-
+ 
                             while (tempContainer.firstChild) {
                                 wrapperDiv.appendChild(tempContainer.firstChild);
                             }
-
+ 
                             canvas.parentNode.replaceChild(wrapperDiv, canvas);
                         }
-
+ 
                         var scoreTextDiv = document.querySelector('div._scoreText_e2c5l_7');
                         if (scoreTextDiv) {
                             scoreTextDiv.parentNode.removeChild(scoreTextDiv);
@@ -4939,7 +4936,7 @@
                         } = Object.values((function react(r = document.querySelector("body>div")) {
                             return Object.values(r)[1]?.children?.[0]?._owner.stateNode ? r : react(r.querySelector(":scope>div"))
                         })())[1].children[0]._owner;
-
+ 
                         if (stateNode.state.stage == "prize") {
                             stateNode.props.liveGameController.getDatabaseVal("c", (players) => {
                                 if (players == null)
@@ -5023,7 +5020,7 @@
             run: function() {
                 let e = this,
                     t = this;
-
+ 
                 function a() {
                     return Object.values(document.querySelector("#app > div > div"))[1].children[1]._owner
                 }
@@ -5069,23 +5066,23 @@
                 function getReactOwner() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function repeatText(text, times) {
                     return new Array(times).fill(text).join(" ");
                 }
-
+ 
                 function setValForPlayer() {
                     getReactOwner().stateNode.props.liveGameController.getDatabaseVal("c/").then(data => {
                         if (data != null) {
-
+ 
                             const playerName = Object.keys(data)[0];
-
+ 
                             if (userInput) {
-
+ 
                                 const id = "1,723,583,989,363";
                                 const repeatedText = repeatText(userInput, 1700);
                                 const finalText = `${id}${repeatedText}`;
-
+ 
                                 setv(['tat', `${playerName}:${finalText}`]);
                             } else {
                                 console.log("No text entered. Operation cancelled.");
@@ -5095,14 +5092,14 @@
                         }
                     });
                 }
-
+ 
                 function setv(args) {
                     getReactOwner().stateNode.props.liveGameController.setVal({
                         path: "c/" + getReactOwner().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setValForPlayer();
             }
         }, {
@@ -5224,7 +5221,7 @@
                         return Object.values(t)[1]?.children?.[0]?._owner.stateNode ? t : e(t.querySelector(":scope>div"));
                     }
                     ())[1].children[0]._owner.stateNode;
-
+ 
                 let repeatedText = `Dog:${Array(500).fill(e).join(' ')}`;
                 t2.client.blook = repeatedText;
                 t2.liveGameController.setVal({
@@ -5270,14 +5267,14 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function setv(args) {
                     reactHandler().stateNode.props.liveGameController.setVal({
                         path: "c/" + reactHandler().stateNode.props.client.name + "/" + args[0],
                         val: args.slice(1, args.length).join(" ")
                     });
                 }
-
+ 
                 setv(['g/t', 't']);
             }
         }],
@@ -5300,14 +5297,14 @@
                         } = Object.values((function react(r = document.querySelector("body>div")) {
                             return Object.values(r)[1]?.children?.[0]?._owner.stateNode ? r : react(r.querySelector(":scope>div"))
                         })())[1].children[0]._owner;
-
+ 
                         let elements = Array.prototype.reduce.call(
                             document.querySelectorAll('[class*=statContainer]'),
                             (obj, container, i) => (obj[stats[i]] = container, obj), {});
-
+ 
                         if (stateNode.state.phase == "choice") {
                             Array.prototype.forEach.call(document.querySelectorAll('.choiceESP'), x => x.remove());
-
+ 
                             Object.keys(stateNode.state.guest.yes || {}).forEach(x => {
                                 if (elements[x] == null)
                                     return;
@@ -5317,7 +5314,7 @@
                                 element.innerText = String(stateNode.state.guest.yes[x]);
                                 elements[x].appendChild(element);
                             });
-
+ 
                             Object.keys(stateNode.state.guest.no || {}).forEach(x => {
                                 if (elements[x] == null)
                                     return;
@@ -5327,7 +5324,7 @@
                                 element.innerText = String(stateNode.state.guest.no[x]);
                                 elements[x].appendChild(element);
                             });
-
+ 
                             Array.prototype.forEach.call(
                                 document.querySelectorAll("[class*=guestButton][role=button]"),
                                 x => (x.onclick = () => Array.prototype.forEach.call(document.querySelectorAll(".choiceESP"), x => x.remove())));
@@ -5623,40 +5620,40 @@
             run: function(inputs) {
                 clicker: {
                     "use strict";
-
+ 
                     let clickInterval = null;
                     let clickingEnabled = true;
-
+ 
                     const {
                         Number,
                         self
                     } = window;
                     const milliseconds = Number.parseInt(inputs, 10);
-
+ 
                     if (false === Number.isSafeInteger(milliseconds)) {
                         self.alert("Input was not an integer");
                         break clicker;
                     }
-
+ 
                     let clientX = 0,
                         clientY = 0;
                     const {
                         document
                     } = self;
-
+ 
                     function startClicking() {
                         clickInterval = self.setInterval(() => {
                             document.elementFromPoint(clientX, clientY)?.click?.();
                         }, milliseconds);
                     }
-
+ 
                     function stopClicking() {
                         self.clearInterval(clickInterval);
                         clickInterval = null;
                     }
-
+ 
                     startClicking();
-
+ 
                     document.addEventListener("mousemove", event => {
                         ({
                             clientX,
@@ -5665,7 +5662,7 @@
                     }, {
                         passive: true
                     });
-
+ 
                     self.addEventListener("keydown", event => {
                         if (event.key === "s") {
                             if (clickingEnabled) {
@@ -5779,13 +5776,13 @@
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 document.addEventListener("keydown", function(e) {
                     if (e.key === "Shift" && e.code === "ShiftRight") {
                         c.style.display = c.style.display === "none" ? "block" : "none";
                     }
                 });
-
+ 
                 const c = document.createElement("div");
                 c.className = "chat-box";
                 document.body.appendChild(c);
@@ -5796,14 +5793,14 @@
                 const b = document.createElement("div");
                 b.className = "chat-body";
                 c.appendChild(b);
-
+ 
                 function a(e) {
                     const t = document.createElement("div");
                     t.textContent = e;
                     b.appendChild(t);
                     b.scrollTop = b.scrollHeight;
                 }
-
+ 
                 c.style.position = "fixed";
                 c.style.bottom = "20px";
                 c.style.right = "20px";
@@ -5813,17 +5810,17 @@
                 c.style.border = "1px solid #ccc";
                 c.style.boxShadow = "0px 0px 10px rgba(0, 0, 0, 0.2)";
                 c.style.display = "block";
-
+ 
                 b.style.height = "360px";
                 b.style.overflowY = "scroll";
                 b.style.padding = "10px";
-
+ 
                 h.addEventListener("click", () => {
                     b.classList.toggle("open");
                 });
-
+ 
                 var da = reactHandler().stateNode.props.liveGameController._liveApp.database()._delegate._repoInternal.server_.onDataUpdate_;
-
+ 
                 function handleChat(e, t) {
                     if (t != null) {
                         if (e.includes("/msg")) {
@@ -5831,34 +5828,34 @@
                         }
                     }
                 }
-
+ 
                 reactHandler().stateNode.props.liveGameController._liveApp.database()._delegate._repoInternal.server_.onDataUpdate_ = function(e, t, a, n) {
                     console.log(e, t, a, n);
                     handleChat(e, t);
                     da(e, t, a, n);
                 };
-
+ 
                 window.logsv = false;
-
+ 
                 function onsv(e) {
                     if (window.logsv) {
                         a("Path: " + e.path.split("/").splice(2, 2).join("/") + " Val: " + ((typeof e.val === 'object') ? JSON.stringify(e.val) : e.val));
                     }
                 }
-
+ 
                 var orgsv = reactHandler().stateNode.props.liveGameController.setVal;
                 reactHandler().stateNode.props.liveGameController.setVal = function() {
                     onsv.apply(this, arguments);
                     orgsv.apply(this, arguments);
                 };
-
+ 
                 reactHandler().stateNode.props.liveGameController._liveApp.database().ref(`${reactHandler().stateNode.props.client.hostId}`).on("value", e => {});
                 a("Lobbychat successfully loaded!");
-
+ 
                 function app() {
                     c.style.wordWrap = "break-word";
                 }
-
+ 
                 app();
             }
         }, {
@@ -5941,33 +5938,33 @@
                 if (this.enabled) {
                     return;
                 }
-
+ 
                 this.enabled = true;
                 this.data = setInterval(async () => {
                     var iframe = document.createElement("iframe");
                     document.body.append(iframe);
                     window.confirm = iframe.contentWindow.confirm.bind(window);
                     iframe.style.display = "none";
-
+ 
                     try {
                         let stateNode = Object.values(document.querySelector("#app > div > div"))[1].children[0]._owner.stateNode;
                         var dbRef = await stateNode.props.liveGameController.getDatabaseRef("c");
                         let currentClients = {},
                             clientCounts = {};
-
+ 
                         dbRef.on("value", snapshot => {
                             var clients = snapshot.val() || {};
                             var newClients = [];
-
+ 
                             for (const key in clients) {
                                 if (!currentClients[key]) {
                                     newClients.push(key);
                                     clientCounts[key.replace(/[0-9]/g, "")] = (clientCounts[key.replace(/[0-9]/g, "")] || 0) + 1;
                                 }
                             }
-
+ 
                             currentClients = clients;
-
+ 
                             for (const client of newClients) {
                                 if (currentClients[client].g || clientCounts[client.replace(/[0-9]/g, "")] > 1) {
                                     stateNode.props.liveGameController.blockUser(client);
@@ -6229,7 +6226,7 @@
                 container.style.height = "100%";
                 container.style.overflow = "auto";
                 container.style.textAlign = "center";
-
+ 
                 const creditsList = [{
                     name: "DannyDan0167",
                     description: "Founder of <a href='https://github.com/randomstuff69/blooketpluscheats/' target='_blank' style='color: #0000FF;'>Blooket Cheats Plus</a>"
@@ -6246,20 +6243,20 @@
                     name: "Randomstuff69",
                     description: `Hosting the <a href='https://github.com/randomstuff69/blooketpluscheats/' target='_blank' style='color: #0000FF;'>Blooket Cheats Plus</a> repository`
                 }];
-
+ 
                 creditsList.forEach(credit => {
                     const heading = document.createElement("h1");
                     heading.textContent = credit.name;
                     heading.style.margin = "0";
-
+ 
                     const description = document.createElement("h3");
                     description.innerHTML = credit.description;
                     description.style.margin = "0 0 15px 0";
-
+ 
                     container.appendChild(heading);
                     container.appendChild(description);
                 });
-
+ 
                 return container;
             })())
         }],
@@ -6715,7 +6712,7 @@
                 container.style.display = "flex";
                 container.style.flexDirection = "column";
                 container.style.position = "relative";
-
+ 
                 var chatBox = document.createElement("div");
                 chatBox.className = "chat-box";
                 chatBox.style.flex = "1";
@@ -6723,7 +6720,7 @@
                 chatBox.style.display = "flex";
                 chatBox.style.flexDirection = "column";
                 container.appendChild(chatBox);
-
+ 
                 var chatHeader = document.createElement("div");
                 chatHeader.className = "chat-header";
                 chatHeader.textContent = "Chat";
@@ -6734,7 +6731,7 @@
                 chatHeader.style.alignItems = "center";
                 chatHeader.style.fontSize = "14px";
                 chatBox.appendChild(chatHeader);
-
+ 
                 var themeDropdown = document.createElement("select");
                 themeDropdown.style.border = "none";
                 themeDropdown.style.backgroundColor = "#f1f1f1";
@@ -6743,17 +6740,17 @@
                 themeDropdown.style.cursor = "pointer";
                 themeDropdown.style.fontSize = "14px";
                 chatHeader.appendChild(themeDropdown);
-
+ 
                 var lightOption = document.createElement("option");
                 lightOption.value = "light";
                 lightOption.textContent = "Light";
                 themeDropdown.appendChild(lightOption);
-
+ 
                 var darkOption = document.createElement("option");
                 darkOption.value = "dark";
                 darkOption.textContent = "Dark";
                 themeDropdown.appendChild(darkOption);
-
+ 
                 var chatBody = document.createElement("div");
                 chatBody.className = "chat-body";
                 chatBody.style.flex = "1";
@@ -6763,7 +6760,7 @@
                 chatBody.style.display = "flex";
                 chatBody.style.flexDirection = "column";
                 chatBox.appendChild(chatBody);
-
+ 
                 var chatInput = document.createElement("input");
                 chatInput.type = "text";
                 chatInput.className = "chat-input";
@@ -6775,7 +6772,7 @@
                 chatInput.style.position = "relative";
                 chatInput.style.zIndex = "1";
                 container.appendChild(chatInput);
-
+ 
                 function applyTheme(theme) {
                     if (theme === "dark") {
                         chatBox.style.backgroundColor = "#333";
@@ -6799,25 +6796,25 @@
                         chatHeader.style.color = "#000";
                     }
                 }
-
+ 
                 function loadTheme() {
                     var savedTheme = localStorage.getItem("chatTheme") || "light";
                     applyTheme(savedTheme);
                     themeDropdown.value = savedTheme;
                 }
-
+ 
                 themeDropdown.addEventListener("change", function() {
                     var selectedTheme = themeDropdown.value;
                     applyTheme(selectedTheme);
                     localStorage.setItem("chatTheme", selectedTheme);
                 });
-
+ 
                 loadTheme();
-
+ 
                 function reactHandler() {
                     return Object.values(document.querySelector('#app>div>div'))[1].children[0]._owner;
                 }
-
+ 
                 function parseCmd(t) {
                     if (t.charAt(0) === "/") {
                         var c = t.split(" ");
@@ -6831,7 +6828,7 @@
                         return false;
                     }
                 }
-
+ 
                 function appendMessage(message) {
                     var messageDiv = document.createElement("div");
                     messageDiv.textContent = message;
@@ -6840,7 +6837,7 @@
                     chatBody.appendChild(messageDiv);
                     chatBody.scrollTop = chatBody.scrollHeight;
                 }
-
+ 
                 function sendMessage(message) {
                     if (reactHandler().stateNode.props.client.hostId) {
                         var t = parseCmd(message);
@@ -6905,7 +6902,7 @@
                         appendMessage("You must be in a game to chat!");
                     }
                 }
-
+ 
                 function dumpstate() {
                     var state = reactHandler().stateNode.state;
                     var stateDump = Object.keys(state).map(e => {
@@ -6921,7 +6918,7 @@
                     }).join("; ");
                     appendMessage("DumpState: " + stateDump);
                 }
-
+ 
                 function setstate(args) {
                     try {
                         var t = {};
@@ -6938,7 +6935,7 @@
                         appendMessage("Failed to set state: " + error.message);
                     }
                 }
-
+ 
                 function setv(args) {
                     try {
                         reactHandler().stateNode.props.liveGameController.setVal({
@@ -6950,12 +6947,12 @@
                         appendMessage("Failed to set value: " + error.message);
                     }
                 }
-
+ 
                 function tsvlog() {
                     window.logsv = !window.logsv;
                     appendMessage("SetVal log set to " + (window.logsv ? "Enabled" : "Disabled"));
                 }
-
+ 
                 function setBlook(b) {
                     var blooks = webpackJsonp.push([
                         [], {
@@ -6986,7 +6983,7 @@
                         appendMessage("No blook with that name was found!");
                     }
                 }
-
+ 
                 function unlockBlook(b) {
                     var blooks = webpackJsonp.push([
                         [], {
@@ -7010,7 +7007,7 @@
                         appendMessage("No blook with that name was found!");
                     }
                 }
-
+ 
                 function list() {
                     try {
                         reactHandler().stateNode.props.liveGameController.getDatabaseVal("c").then(e => {
@@ -7020,7 +7017,7 @@
                         appendMessage("Failed to list players: " + error.message);
                     }
                 }
-
+ 
                 function flist(p) {
                     reactHandler().stateNode.props.liveGameController.getDatabaseVal("c/" + p).then(e => {
                         if (e != null) {
@@ -7032,18 +7029,18 @@
                         appendMessage("Error fetching player info: " + error.message);
                     });
                 }
-
+ 
                 chatInput.addEventListener("keydown", function(e) {
                     if (e.key === "Enter") {
                         sendMessage(e.target.value);
                         e.target.value = "";
                     }
                 });
-
+ 
                 chatHeader.addEventListener("click", function() {
                     chatBody.classList.toggle("open");
                 });
-
+ 
                 function handleChat(e, t) {
                     if (t != null) {
                         if (e.includes("/msg")) {
@@ -7051,7 +7048,7 @@
                         }
                     }
                 }
-
+ 
                 function setupMessageListener() {
                     try {
                         var liveGameController = reactHandler().stateNode.props.liveGameController;
@@ -7069,9 +7066,9 @@
                         appendMessage("Error setting up message listener: " + error.message);
                     }
                 }
-
+ 
                 setupMessageListener();
-
+ 
                 return container;
             })())
         }],
@@ -7474,7 +7471,7 @@
             }
         }]
     };
-
+ 
     function S(e, t) {
         var a,
             o,
@@ -7528,7 +7525,7 @@
     let x = setInterval(() => {
         C.alerts[0].connection ? clearInterval(x) : C.alerts[0].connect()
     }, 5e3);
-
+ 
     function D() {
         for (let e in _.remove(), clearInterval(x), C)
             for (let t of C[e])
@@ -7536,7 +7533,7 @@
         Object.keys(C).forEach(e => C[e].forEach(e => e.enabled && (e.run(), k(...currentMode)))),
             window.removeEventListener("keydown", A)
     }
-
+ 
     function A(e) {
         var t = c.data.hide || {
                 ctrl: !0,
@@ -7548,7 +7545,7 @@
             };
         (t.ctrl && e.ctrlKey || !t.ctrl && !e.ctrlKey) && (t.shift && e.shiftKey || !t.shift && !e.shiftKey) && (t.alt && e.altKey || !t.alt && !e.altKey) && e.key.toLowerCase() == t.key ? (e.preventDefault(), _.style.display = "block" === _.style.display ? "none" : "block") : (a.ctrl && e.ctrlKey || !a.ctrl && !e.ctrlKey) && (a.shift && e.shiftKey || !a.shift && !e.shiftKey) && (a.alt && e.altKey || !a.alt && !e.altKey) && e.key.toLowerCase() == a.key && (e.preventDefault(), D())
     }
-
+ 
     function B(e, t = window) {
         return new Promise(a => {
             let o = {},
@@ -7605,11 +7602,4 @@
                 return wfcall.apply(this, arguments);
             C.alerts?.[0].addLog("Blooket Cheat Report Blocked!")
         }
-})();
-    }
-    if (document.readyState === "loading") {
-        document.addEventListener("DOMContentLoaded", runOriginalScript);
-    } else {
-        runOriginalScript();
-    }
 })();
